@@ -4,9 +4,9 @@
   "description": "scaffold for express server",
   "main": "./server/server.ts",
   "scripts": {
-    "start": "node dist/server/server.js",
-    "dev": "nodemon --watch 'server/**/*.ts' --exec ts-node server/server.ts",
-    "build": "tsc",
+    "start": "node init && node dist/server/server.js",
+    "dev": "node init && nodemon --watch 'server/**/*.ts' --exec ts-node server/server.ts",
+    "build": "node init && tsc",
     "test": "echo \"Error: no test specified\" && exit 1",
     "db:generate": "drizzle-kit generate",
     "db:push": "drizzle-kit push",
